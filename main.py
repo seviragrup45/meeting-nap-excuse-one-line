@@ -8,8 +8,8 @@ MIN_CHARS = 1
 MAX_CHARS = 160
 
 ENTRY_TEXT = (
-    "I wasn't asleep! Dale on speaker hits the exact idle of my dad's '98 Buick. "
-    "That's why I just asked if we're past Toledo."
+    "I wasn't asleep! Dale on speaker hits the exact idle of my dad's '98 Buick—"
+    "when he muted on slide 17 I thought we'd parked. I'm staying in the car."
 )
 
 
